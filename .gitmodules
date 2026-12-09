@@ -1,9 +1,11 @@
 [submodule "UniMaaSDT"]
 	path = UniMaaSDT
 	url = https://github.com/UniMaaS-project-eu/UniMaaSDT
+	branch = master
 [submodule "pilots/Adient"]
 	path = pilots/Adient
 	url = https://github.com/UniMaaS-project-eu/ADIENT_DT
+	branch = master
 [submodule "pilots/dtmodels/Aegean"]
 	path = pilots/dtmodels/Aegean
 	url = https://github.com/UniMaaS-project-eu/WP5-QUB-Aegean
