@@ -1,0 +1,6 @@
+[submodule "UniMaaSDT"]
+	path = UniMaaSDT
+	url = https://github.com/UniMaaS-project-eu/UniMaaSDT
+[submodule "pilots/Adient"]
+	path = pilots/Adient
+	url = https://github.com/UniMaaS-project-eu/ADIENT_DT
