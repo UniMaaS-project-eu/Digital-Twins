@@ -9,3 +9,6 @@
 [submodule "pilots/dtmodels/Aegean"]
 	path = pilots/dtmodels/Aegean
 	url = https://github.com/UniMaaS-project-eu/WP5-QUB-Aegean
+[submodule "pilots/Aegean"]
+	path = pilots/Aegean
+	url = https://github.com/UniMaaS-project-eu/AEGEAN_DT
